@@ -1,8 +1,8 @@
 {
-  "lastRunAt": "2026-11-29T09:31:28.578Z",
+  "lastRunAt": "2026-11-30T10:41:08.045Z",
   "mode": "online",
   "totals": {
-    "entries": 677,
+    "entries": 674,
     "free": 115,
     "platforms": 27,
     "byPlatform": {
@@ -23,7 +23,7 @@
       "community:nvidia-nim": 2,
       "nvidia-nim": 1,
       "opencode": 110,
-      "openrouter": 476,
+      "openrouter": 473,
       "community:openrouter": 7,
       "community:ovhcloud-ai-endpoints": 9,
       "community:runcrate": 5,
@@ -68,12 +68,12 @@
     "opencode": {
       "status": "ok",
       "count": 110,
-      "durationMs": 205
+      "durationMs": 154
     },
     "openrouter": {
       "status": "ok",
-      "count": 475,
-      "durationMs": 88
+      "count": 472,
+      "durationMs": 56
     },
     "siliconflow": {
       "status": "skipped",
@@ -84,7 +84,7 @@
     "github-models": {
       "status": "error",
       "error": "Unexpected token 'O', \"OK\r\n\" is not valid JSON",
-      "durationMs": 1238
+      "durationMs": 1226
     },
     "google-ai-studio": {
       "status": "skipped",
@@ -113,7 +113,7 @@
     "nvidia-nim": {
       "status": "skipped",
       "count": 0,
-      "durationMs": 0,
+      "durationMs": 1,
       "skipped": "缺少 NVIDIA_API_KEY（模型目录接口需要密钥）"
     },
     "groq": {
@@ -167,12 +167,12 @@
     "mnfst-awesome-free-llm-apis": {
       "status": "ok",
       "count": 81,
-      "durationMs": 143
+      "durationMs": 86
     },
     "awesome-freellm-apis-readme": {
       "status": "ok",
       "count": 0,
-      "durationMs": 99,
+      "durationMs": 65,
       "reference": {
         "id": "awesome-freellm-apis-readme",
         "label": "awesome-freellm-apis (134+ 免费 LLM API 大全 README)",
