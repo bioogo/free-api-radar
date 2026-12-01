@@ -1,15 +1,15 @@
 # 全平台免费可调用 API 雷达（free-api-radar）
 
-> 生成时间：2026-11-30T10:41:08.045Z（在线拉取）
-> 共收录 **115** 条免费条目 / **674** 条模型记录（curated 种子 11 条，缓存 0 条）。
+> 生成时间：2026-12-01T18:09:58.918Z（在线拉取）
+> 共收录 **116** 条免费条目 / **671** 条模型记录（curated 种子 11 条，缓存 0 条）。
 > ⚠️ 免费额度、限速与定价会随时调整，**以各平台官网为准**；标注 "unknown" 的条目表示接口未返回定价信息，需自行核实。
 
 ## 源状态
 
 | 源 | 状态 | 条目数 | 说明 |
 | --- | --- | --- | --- |
-| OpenCode Zen（WorkSwarm 同源免费网关） | ok | 110 |  |
-| OpenRouter | ok | 472 |  |
+| OpenCode Zen（WorkSwarm 同源免费网关） | ok | 109 |  |
+| OpenRouter | ok | 470 |  |
 | SiliconFlow 硅基流动 | skipped | 0 | 缺少 SILICONFLOW_API_KEY（SiliconFlow 模型目录接口需要密钥） |
 | GitHub Models | error | 0 | Unexpected token 'O', "OK
 " is not valid JSON |
@@ -268,6 +268,7 @@
 | Free Models Router（`openrouter/free`） | chat | permanent | 200000 | 无需 Key |  |
 | Particle AI: Particle-1 (free)（`particle-ai/particle-1:free`） | chat | permanent | 1048576 | 无需 Key |  |
 | Recursive: Flint (free)（`recursive/flint-v1.0:free`） | chat | permanent | 262144 | 无需 Key |  |
+| ScaleDown: Toolcall (free)（`scaledown/toolcall:free`） | chat | permanent | 1000000 | 无需 Key |  |
 
 ### 阶跃星辰 Step（stepfun）
 
