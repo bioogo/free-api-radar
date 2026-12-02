@@ -1,15 +1,15 @@
 # 全平台免费可调用 API 雷达（free-api-radar）
 
-> 生成时间：2026-12-01T18:09:58.918Z（在线拉取）
-> 共收录 **116** 条免费条目 / **671** 条模型记录（curated 种子 11 条，缓存 0 条）。
+> 生成时间：2026-12-02T23:25:23.632Z（在线拉取）
+> 共收录 **114** 条免费条目 / **667** 条模型记录（curated 种子 11 条，缓存 0 条）。
 > ⚠️ 免费额度、限速与定价会随时调整，**以各平台官网为准**；标注 "unknown" 的条目表示接口未返回定价信息，需自行核实。
 
 ## 源状态
 
 | 源 | 状态 | 条目数 | 说明 |
 | --- | --- | --- | --- |
-| OpenCode Zen（WorkSwarm 同源免费网关） | ok | 109 |  |
-| OpenRouter | ok | 470 |  |
+| OpenCode Zen（WorkSwarm 同源免费网关） | ok | 108 |  |
+| OpenRouter | ok | 467 |  |
 | SiliconFlow 硅基流动 | skipped | 0 | 缺少 SILICONFLOW_API_KEY（SiliconFlow 模型目录接口需要密钥） |
 | GitHub Models | error | 0 | Unexpected token 'O', "OK
 " is not valid JSON |
@@ -239,7 +239,6 @@
 
 | 模型 | 类别 | 免费类型 | 上下文 | 认证 | 备注 |
 | --- | --- | --- | --- | --- | --- |
-| beam-free（`beam-free`） | chat | permanent | — | 无需 Key | OpenCode Zen 网关（opencode.ai/zen），华为 WorkSwarm 免费模型的同源网关；免密钥，OpenAI 兼容。 |
 | deepseek-v4.1-flash-free（`deepseek-v4.1-flash-free`） | chat | permanent | — | 无需 Key | OpenCode Zen 网关（opencode.ai/zen），华为 WorkSwarm 免费模型的同源网关；免密钥，OpenAI 兼容。 |
 | flint-40b-free（`flint-40b-free`） | chat | permanent | — | 无需 Key | OpenCode Zen 网关（opencode.ai/zen），华为 WorkSwarm 免费模型的同源网关；免密钥，OpenAI 兼容。 |
 | hy4-flash-free（`hy4-flash-free`） | chat | permanent | — | 无需 Key | OpenCode Zen 网关（opencode.ai/zen），华为 WorkSwarm 免费模型的同源网关；免密钥，OpenAI 兼容。 |
@@ -266,8 +265,7 @@
 | NVIDIA: Nemotron 3.5 Lightning (free)（`nvidia/nemotron-3.5-lightning:free`） | chat | permanent | 1000000 | 无需 Key |  |
 | NVIDIA: Nemotron 3.5 Super VL (free)（`nvidia/nemotron-3.5-super-vl:free`） | chat | permanent | 1000000 | 无需 Key |  |
 | Free Models Router（`openrouter/free`） | chat | permanent | 200000 | 无需 Key |  |
-| Particle AI: Particle-1 (free)（`particle-ai/particle-1:free`） | chat | permanent | 1048576 | 无需 Key |  |
-| Recursive: Flint (free)（`recursive/flint-v1.0:free`） | chat | permanent | 262144 | 无需 Key |  |
+| Recursive: Flint 1.1 (free)（`recursive/flint-v1.1:free`） | chat | permanent | 262144 | 无需 Key |  |
 | ScaleDown: Toolcall (free)（`scaledown/toolcall:free`） | chat | permanent | 1000000 | 无需 Key |  |
 
 ### 阶跃星辰 Step（stepfun）
