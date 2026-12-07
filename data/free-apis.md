@@ -1,14 +1,14 @@
 # 全平台免费可调用 API 雷达（free-api-radar）
 
-> 生成时间：2026-12-06T09:31:42.873Z（在线拉取）
-> 共收录 **119** 条免费条目 / **666** 条模型记录（curated 种子 11 条，缓存 0 条）。
+> 生成时间：2026-12-07T10:35:13.174Z（在线拉取）
+> 共收录 **117** 条免费条目 / **666** 条模型记录（curated 种子 11 条，缓存 0 条）。
 > ⚠️ 免费额度、限速与定价会随时调整，**以各平台官网为准**；标注 "unknown" 的条目表示接口未返回定价信息，需自行核实。
 
 ## 源状态
 
 | 源 | 状态 | 条目数 | 说明 |
 | --- | --- | --- | --- |
-| OpenCode Zen（WorkSwarm 同源免费网关） | ok | 110 |  |
+| OpenCode Zen（WorkSwarm 同源免费网关） | ok | 111 |  |
 | OpenRouter | ok | 464 |  |
 | SiliconFlow 硅基流动 | skipped | 0 | 缺少 SILICONFLOW_API_KEY（SiliconFlow 模型目录接口需要密钥） |
 | GitHub Models | error | 0 | Unexpected token 'O', "OK
@@ -26,7 +26,7 @@
 | Together AI | skipped | 0 | 缺少 TOGETHER_API_KEY（模型目录接口需要密钥） |
 | DeepSeek 官方 | skipped | 0 | 缺少 DEEPSEEK_API_KEY（模型目录接口需要密钥） |
 | 百度千帆 | skipped | 0 | 缺少 QIANFAN_ACCESS_KEY（模型目录接口需要密钥） |
-| 社区清单 mnfst/awesome-free-llm-apis (data.json) | ok | 81 |  |
+| 社区清单 mnfst/awesome-free-llm-apis (data.json) | ok | 80 |  |
 | awesome-freellm-apis (134+ 免费 LLM API 大全 README) | ok | 0 | /home/runner/work/free-api-radar/free-api-radar/data/references/awesome-freellm-apis.md |
 
 ## 免费可调用条目（按平台）
@@ -102,7 +102,6 @@
 
 | 模型 | 类别 | 免费类型 | 上下文 | 认证 | 备注 |
 | --- | --- | --- | --- | --- | --- |
-| Gemini 2.5 Flash（`gemini-2.5-flash`） | chat | permanent | 1048576 | 需要 Key | Text + Image + Audio + Video |
 | Gemini 2.5 Flash-Lite（`gemini-2.5-flash-lite`） | chat | permanent | 1048576 | 需要 Key | Text + Image + Audio + Video |
 | Gemini 3.1 Flash-Lite（`gemini-3.1-flash-lite`） | chat | permanent | 1048576 | 需要 Key | Text + Image + Audio + Video |
 | Gemini 3.5 Flash-Lite（`gemini-3.5-flash-lite`） | chat | permanent | 1048576 | 需要 Key | Text + Image + Audio + Video |
@@ -118,6 +117,14 @@
 | openai/gpt-oss-120b（`openai/gpt-oss-120b`） | chat | permanent | 134144 | 需要 Key | Text |
 | openai/gpt-oss-20b（`openai/gpt-oss-20b`） | chat | permanent | 134144 | 需要 Key | Text |
 | qwen/qwen3.8-27b（`qwen/qwen3.8-27b`） | chat | permanent | 134144 | 需要 Key | Text + Image |
+
+### Inpherio（community:inpherio）
+
+| 模型 | 类别 | 免费类型 | 上下文 | 认证 | 备注 |
+| --- | --- | --- | --- | --- | --- |
+| granite3.3:2b（`granite3.3:2b`） | chat | permanent | 134144 | 需要 Key | Text |
+| qwen3.5:0.8b（`qwen3.5:0.8b`） | chat | permanent | 268288 | 需要 Key | Text + Vision |
+| qwen3.5:2b（`qwen3.5:2b`） | chat | permanent | 268288 | 需要 Key | Text + Vision |
 
 ### Kilo Code（community:kilo-code）
 
@@ -135,7 +142,6 @@
 
 | 模型 | 类别 | 免费类型 | 上下文 | 认证 | 备注 |
 | --- | --- | --- | --- | --- | --- |
-| codestral-latest（`codestral-latest`） | code | permanent | 32768 | 需要 Key | Text |
 | gpt-oss:20b（`gpt-oss:20b`） | chat | permanent | 131072 | 需要 Key | Text |
 
 ### ModelScope（community:modelscope）
@@ -163,7 +169,6 @@
 | nvidia/nemotron-3-ultra-550b-a55b:free（`nvidia/nemotron-3-ultra-550b-a55b:free`） | chat | permanent | 1048576 | 需要 Key | Text |
 | nvidia/nemotron-3.5-lightning:free（`nvidia/nemotron-3.5-lightning:free`） | chat | permanent | 1048576 | 需要 Key | Text |
 | nvidia/nemotron-3.5-super-vl:free（`nvidia/nemotron-3.5-super-vl:free`） | chat | permanent | 1048576 | 需要 Key | Text + Image + Video |
-| recursive/flint-v1.0:free（`recursive/flint-v1.0:free`） | chat | permanent | 268288 | 需要 Key | Text |
 
 ### OVHcloud AI Endpoints（community:ovhcloud-ai-endpoints）
 
@@ -194,7 +199,6 @@
 | 模型 | 类别 | 免费类型 | 上下文 | 认证 | 备注 |
 | --- | --- | --- | --- | --- | --- |
 | tencent/Hunyuan-MT-7B（`tencent/Hunyuan-MT-7B`） | chat | permanent | — | 需要 Key | Text |
-| XingChenAGI/Xing4.0-29B（`XingChenAGI/Xing4.0-29B`） | chat | permanent | — | 需要 Key | Text |
 
 ### Z AI (Zhipu AI)（community:z-ai-zhipu-ai-）
 
@@ -256,7 +260,6 @@
 | 模型 | 类别 | 免费类型 | 上下文 | 认证 | 备注 |
 | --- | --- | --- | --- | --- | --- |
 | Recursive: Flint Latest (free)（`~recursive/flint-latest:free`） | chat | permanent | 262144 | 无需 Key |  |
-| Baidu: ERNIE-5.5-Flash-Preview (free)（`baidu/ernie-5.5-flash-preview:free`） | chat | permanent | 1024000 | 无需 Key |  |
 | DeepSeek R1 (free)（`deepseek/deepseek-r1:free`） | reasoning | permanent | 163840 | 无需 Key | 种子数据；refresh 时会被 OpenRouter 实时目录覆盖 |
 | Google: Gemma 4 26B A4B  (free)（`google/gemma-4-26b-a4b-it:free`） | chat | permanent | 262144 | 无需 Key |  |
 | Google: Gemma 4 31B (free)（`google/gemma-4-31b-it:free`） | chat | permanent | 262144 | 无需 Key |  |
