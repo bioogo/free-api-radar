@@ -1,8 +1,8 @@
 {
-  "lastRunAt": "2026-12-08T12:27:03.972Z",
+  "lastRunAt": "2026-12-09T13:46:59.034Z",
   "mode": "online",
   "totals": {
-    "entries": 674,
+    "entries": 682,
     "free": 117,
     "platforms": 28,
     "byPlatform": {
@@ -23,8 +23,8 @@
       "community:modelscope": 3,
       "community:nvidia-nim": 2,
       "nvidia-nim": 1,
-      "opencode": 111,
-      "openrouter": 473,
+      "opencode": 116,
+      "openrouter": 476,
       "community:openrouter": 6,
       "community:ovhcloud-ai-endpoints": 9,
       "community:runcrate": 5,
@@ -69,13 +69,13 @@
   "perSource": {
     "opencode": {
       "status": "ok",
-      "count": 111,
-      "durationMs": 221
+      "count": 116,
+      "durationMs": 238
     },
     "openrouter": {
       "status": "ok",
-      "count": 472,
-      "durationMs": 93
+      "count": 475,
+      "durationMs": 67
     },
     "siliconflow": {
       "status": "skipped",
@@ -86,12 +86,12 @@
     "github-models": {
       "status": "error",
       "error": "Unexpected token 'O', \"OK\r\n\" is not valid JSON",
-      "durationMs": 1497
+      "durationMs": 1255
     },
     "google-ai-studio": {
       "status": "skipped",
       "count": 0,
-      "durationMs": 1,
+      "durationMs": 0,
       "skipped": "缺少 GEMINI_API_KEY（AI Studio 免费额度需密钥，可到 aistudio.google.com 申请）"
     },
     "zhipu": {
@@ -103,7 +103,7 @@
     "dashscope": {
       "status": "skipped",
       "count": 0,
-      "durationMs": 0,
+      "durationMs": 1,
       "skipped": "缺少 DASHSCOPE_API_KEY"
     },
     "cloudflare-workers-ai": {
@@ -169,12 +169,12 @@
     "mnfst-awesome-free-llm-apis": {
       "status": "ok",
       "count": 80,
-      "durationMs": 116
+      "durationMs": 92
     },
     "awesome-freellm-apis-readme": {
       "status": "ok",
       "count": 0,
-      "durationMs": 65,
+      "durationMs": 79,
       "reference": {
         "id": "awesome-freellm-apis-readme",
         "label": "awesome-freellm-apis (134+ 免费 LLM API 大全 README)",
