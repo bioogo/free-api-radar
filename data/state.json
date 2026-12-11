@@ -1,10 +1,10 @@
 {
-  "lastRunAt": "2026-12-10T16:01:40.936Z",
+  "lastRunAt": "2026-12-11T17:12:48.814Z",
   "mode": "online",
   "totals": {
-    "entries": 682,
-    "free": 116,
-    "platforms": 28,
+    "entries": 676,
+    "free": 120,
+    "platforms": 29,
     "byPlatform": {
       "community:aion-labs": 4,
       "community:axforge": 4,
@@ -24,11 +24,12 @@
       "community:nvidia-nim": 2,
       "nvidia-nim": 1,
       "opencode": 117,
-      "openrouter": 475,
+      "openrouter": 465,
       "community:openrouter": 6,
       "community:ovhcloud-ai-endpoints": 9,
       "community:runcrate": 5,
       "community:siliconflow": 1,
+      "community:vaaya": 4,
       "community:z-ai-zhipu-ai-": 3,
       "workswarm": 1,
       "moonshot": 1,
@@ -59,6 +60,7 @@
       "community:ovhcloud-ai-endpoints": 9,
       "community:runcrate": 5,
       "community:siliconflow": 1,
+      "community:vaaya": 4,
       "community:z-ai-zhipu-ai-": 3,
       "workswarm": 1,
       "moonshot": 1,
@@ -70,12 +72,12 @@
     "opencode": {
       "status": "ok",
       "count": 117,
-      "durationMs": 102
+      "durationMs": 239
     },
     "openrouter": {
       "status": "ok",
-      "count": 474,
-      "durationMs": 60
+      "count": 464,
+      "durationMs": 113
     },
     "siliconflow": {
       "status": "skipped",
@@ -86,7 +88,7 @@
     "github-models": {
       "status": "error",
       "error": "Unexpected token 'O', \"OK\r\n\" is not valid JSON",
-      "durationMs": 1035
+      "durationMs": 1283
     },
     "google-ai-studio": {
       "status": "skipped",
@@ -103,7 +105,7 @@
     "dashscope": {
       "status": "skipped",
       "count": 0,
-      "durationMs": 1,
+      "durationMs": 0,
       "skipped": "缺少 DASHSCOPE_API_KEY"
     },
     "cloudflare-workers-ai": {
@@ -168,13 +170,13 @@
     },
     "mnfst-awesome-free-llm-apis": {
       "status": "ok",
-      "count": 80,
-      "durationMs": 17
+      "count": 84,
+      "durationMs": 118
     },
     "awesome-freellm-apis-readme": {
       "status": "ok",
       "count": 0,
-      "durationMs": 42,
+      "durationMs": 167,
       "reference": {
         "id": "awesome-freellm-apis-readme",
         "label": "awesome-freellm-apis (134+ 免费 LLM API 大全 README)",
