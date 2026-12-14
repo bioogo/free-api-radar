@@ -1,9 +1,9 @@
 {
-  "lastRunAt": "2026-12-13T15:05:38.254Z",
+  "lastRunAt": "2026-12-14T16:25:48.590Z",
   "mode": "online",
   "totals": {
-    "entries": 681,
-    "free": 119,
+    "entries": 692,
+    "free": 121,
     "platforms": 29,
     "byPlatform": {
       "community:aion-labs": 4,
@@ -23,8 +23,8 @@
       "community:modelscope": 3,
       "community:nvidia-nim": 2,
       "nvidia-nim": 1,
-      "opencode": 120,
-      "openrouter": 467,
+      "opencode": 128,
+      "openrouter": 470,
       "community:openrouter": 6,
       "community:ovhcloud-ai-endpoints": 9,
       "community:runcrate": 5,
@@ -55,7 +55,7 @@
       "community:nvidia-nim": 2,
       "nvidia-nim": 1,
       "opencode": 10,
-      "openrouter": 15,
+      "openrouter": 17,
       "community:openrouter": 6,
       "community:ovhcloud-ai-endpoints": 9,
       "community:runcrate": 5,
@@ -71,13 +71,13 @@
   "perSource": {
     "opencode": {
       "status": "ok",
-      "count": 120,
-      "durationMs": 200
+      "count": 128,
+      "durationMs": 128
     },
     "openrouter": {
       "status": "ok",
-      "count": 466,
-      "durationMs": 107
+      "count": 469,
+      "durationMs": 81
     },
     "siliconflow": {
       "status": "skipped",
@@ -88,7 +88,7 @@
     "github-models": {
       "status": "error",
       "error": "Unexpected token 'O', \"OK\r\n\" is not valid JSON",
-      "durationMs": 1284
+      "durationMs": 1100
     },
     "google-ai-studio": {
       "status": "skipped",
@@ -171,12 +171,12 @@
     "mnfst-awesome-free-llm-apis": {
       "status": "ok",
       "count": 84,
-      "durationMs": 118
+      "durationMs": 81
     },
     "awesome-freellm-apis-readme": {
       "status": "ok",
       "count": 0,
-      "durationMs": 87,
+      "durationMs": 101,
       "reference": {
         "id": "awesome-freellm-apis-readme",
         "label": "awesome-freellm-apis (134+ 免费 LLM API 大全 README)",
