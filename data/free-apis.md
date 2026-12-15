@@ -1,15 +1,15 @@
 # 全平台免费可调用 API 雷达（free-api-radar）
 
-> 生成时间：2026-12-14T16:25:48.590Z（在线拉取）
-> 共收录 **121** 条免费条目 / **692** 条模型记录（curated 种子 11 条，缓存 0 条）。
+> 生成时间：2026-12-15T20:55:07.350Z（在线拉取）
+> 共收录 **122** 条免费条目 / **695** 条模型记录（curated 种子 11 条，缓存 0 条）。
 > ⚠️ 免费额度、限速与定价会随时调整，**以各平台官网为准**；标注 "unknown" 的条目表示接口未返回定价信息，需自行核实。
 
 ## 源状态
 
 | 源 | 状态 | 条目数 | 说明 |
 | --- | --- | --- | --- |
-| OpenCode Zen（WorkSwarm 同源免费网关） | ok | 128 |  |
-| OpenRouter | ok | 469 |  |
+| OpenCode Zen（WorkSwarm 同源免费网关） | ok | 129 |  |
+| OpenRouter | ok | 471 |  |
 | SiliconFlow 硅基流动 | skipped | 0 | 缺少 SILICONFLOW_API_KEY（SiliconFlow 模型目录接口需要密钥） |
 | GitHub Models | error | 0 | Unexpected token 'O', "OK
 " is not valid JSON |
@@ -282,6 +282,7 @@
 | NVIDIA: Nemotron 3.5 Super VL (free)（`nvidia/nemotron-3.5-super-vl:free`） | chat | permanent | 1000000 | 无需 Key |  |
 | Free Models Router（`openrouter/free`） | chat | permanent | 200000 | 无需 Key |  |
 | Recursive: Flint 1.1 (free)（`recursive/flint-v1.1:free`） | chat | permanent | 262144 | 无需 Key |  |
+| ScaleDown: Toolcall Fast (free)（`scaledown/toolcall-fast:free`） | chat | permanent | 100000 | 无需 Key |  |
 | ScaleDown: Toolcall (free)（`scaledown/toolcall:free`） | chat | permanent | 1000000 | 无需 Key |  |
 | Z.ai: GLM 5.3 (free)（`z-ai/glm-5.3:free`） | chat | permanent | 1048576 | 无需 Key |  |
 
