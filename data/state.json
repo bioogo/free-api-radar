@@ -1,8 +1,8 @@
 {
-  "lastRunAt": "2026-12-16T12:55:29.306Z",
+  "lastRunAt": "2026-12-17T07:49:42.496Z",
   "mode": "online",
   "totals": {
-    "entries": 698,
+    "entries": 699,
     "free": 122,
     "platforms": 29,
     "byPlatform": {
@@ -23,8 +23,8 @@
       "community:modelscope": 3,
       "community:nvidia-nim": 2,
       "nvidia-nim": 1,
-      "opencode": 130,
-      "openrouter": 474,
+      "opencode": 132,
+      "openrouter": 473,
       "community:openrouter": 6,
       "community:ovhcloud-ai-endpoints": 9,
       "community:runcrate": 5,
@@ -71,13 +71,13 @@
   "perSource": {
     "opencode": {
       "status": "ok",
-      "count": 130,
-      "durationMs": 368
+      "count": 132,
+      "durationMs": 96
     },
     "openrouter": {
       "status": "ok",
-      "count": 473,
-      "durationMs": 54
+      "count": 472,
+      "durationMs": 67
     },
     "siliconflow": {
       "status": "skipped",
@@ -88,7 +88,7 @@
     "github-models": {
       "status": "error",
       "error": "Unexpected token 'O', \"OK\r\n\" is not valid JSON",
-      "durationMs": 1648
+      "durationMs": 1070
     },
     "google-ai-studio": {
       "status": "skipped",
@@ -171,12 +171,12 @@
     "mnfst-awesome-free-llm-apis": {
       "status": "ok",
       "count": 84,
-      "durationMs": 103
+      "durationMs": 24
     },
     "awesome-freellm-apis-readme": {
       "status": "ok",
       "count": 0,
-      "durationMs": 115,
+      "durationMs": 47,
       "reference": {
         "id": "awesome-freellm-apis-readme",
         "label": "awesome-freellm-apis (134+ 免费 LLM API 大全 README)",
