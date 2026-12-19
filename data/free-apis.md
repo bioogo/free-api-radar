@@ -1,15 +1,15 @@
 # 全平台免费可调用 API 雷达（free-api-radar）
 
-> 生成时间：2026-12-18T07:24:11.289Z（在线拉取）
-> 共收录 **122** 条免费条目 / **699** 条模型记录（curated 种子 11 条，缓存 0 条）。
+> 生成时间：2026-12-19T07:05:19.778Z（在线拉取）
+> 共收录 **127** 条免费条目 / **713** 条模型记录（curated 种子 11 条，缓存 0 条）。
 > ⚠️ 免费额度、限速与定价会随时调整，**以各平台官网为准**；标注 "unknown" 的条目表示接口未返回定价信息，需自行核实。
 
 ## 源状态
 
 | 源 | 状态 | 条目数 | 说明 |
 | --- | --- | --- | --- |
-| OpenCode Zen（WorkSwarm 同源免费网关） | ok | 132 |  |
-| OpenRouter | ok | 472 |  |
+| OpenCode Zen（WorkSwarm 同源免费网关） | ok | 137 |  |
+| OpenRouter | ok | 477 |  |
 | SiliconFlow 硅基流动 | skipped | 0 | 缺少 SILICONFLOW_API_KEY（SiliconFlow 模型目录接口需要密钥） |
 | GitHub Models | error | 0 | Unexpected token 'O', "OK
 " is not valid JSON |
@@ -26,7 +26,7 @@
 | Together AI | skipped | 0 | 缺少 TOGETHER_API_KEY（模型目录接口需要密钥） |
 | DeepSeek 官方 | skipped | 0 | 缺少 DEEPSEEK_API_KEY（模型目录接口需要密钥） |
 | 百度千帆 | skipped | 0 | 缺少 QIANFAN_ACCESS_KEY（模型目录接口需要密钥） |
-| 社区清单 mnfst/awesome-free-llm-apis (data.json) | ok | 84 |  |
+| 社区清单 mnfst/awesome-free-llm-apis (data.json) | ok | 88 |  |
 | awesome-freellm-apis (134+ 免费 LLM API 大全 README) | ok | 0 | /home/runner/work/free-api-radar/free-api-radar/data/references/awesome-freellm-apis.md |
 
 ## 免费可调用条目（按平台）
@@ -60,6 +60,14 @@
 | mimo-v2.6-flash（`mimo-v2.6-flash`） | chat | permanent | 268288 | 需要 Key | Text + Vision |
 | qwen3.8-27b（`qwen3.8-27b`） | chat | permanent | 268288 | 需要 Key | Text + Vision |
 | qwen3.8-flash-next（`qwen3.8-flash-next`） | chat | permanent | 512000 | 需要 Key | Text + Vision |
+
+### CLōD（community:cl-d）
+
+| 模型 | 类别 | 免费类型 | 上下文 | 认证 | 备注 |
+| --- | --- | --- | --- | --- | --- |
+| clod/gemma-4-31b-it（`clod/gemma-4-31b-it`） | chat | permanent | 262144 | 需要 Key | Text + Image |
+| clod/qwen3p5-9b（`clod/qwen3p5-9b`） | chat | permanent | 268288 | 需要 Key | Text + Image |
+| clod/trinity-mini（`clod/trinity-mini`） | chat | permanent | 131072 | 需要 Key | Text (reasoning) |
 
 ### Cloudflare Workers AI（community:cloudflare-workers-ai）
 
@@ -122,6 +130,7 @@
 
 | 模型 | 类别 | 免费类型 | 上下文 | 认证 | 备注 |
 | --- | --- | --- | --- | --- | --- |
+| gemma4:e4b（`gemma4:e4b`） | chat | permanent | 134144 | 需要 Key | Text + Vision |
 | granite3.3:2b（`granite3.3:2b`） | chat | permanent | 134144 | 需要 Key | Text |
 | qwen3.5:0.8b（`qwen3.5:0.8b`） | chat | permanent | 268288 | 需要 Key | Text + Vision |
 | qwen3.5:2b（`qwen3.5:2b`） | chat | permanent | 268288 | 需要 Key | Text + Vision |
@@ -281,6 +290,7 @@
 | NVIDIA: Nemotron 3.5 Lightning (free)（`nvidia/nemotron-3.5-lightning:free`） | chat | permanent | 1000000 | 无需 Key |  |
 | NVIDIA: Nemotron 3.5 Super VL (free)（`nvidia/nemotron-3.5-super-vl:free`） | chat | permanent | 1000000 | 无需 Key |  |
 | Free Models Router（`openrouter/free`） | chat | permanent | 200000 | 无需 Key |  |
+| Prime Intellect: INTELLECT-4 (free)（`prime-intellect/intellect-4:free`） | chat | permanent | 1048576 | 无需 Key |  |
 | Recursive: Flint 1.1 (free)（`recursive/flint-v1.1:free`） | chat | permanent | 262144 | 无需 Key |  |
 | ScaleDown: Toolcall Fast (free)（`scaledown/toolcall-fast:free`） | chat | permanent | 100000 | 无需 Key |  |
 | ScaleDown: Toolcall (free)（`scaledown/toolcall:free`） | chat | permanent | 1000000 | 无需 Key |  |
