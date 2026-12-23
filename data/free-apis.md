@@ -1,7 +1,7 @@
 # 全平台免费可调用 API 雷达（free-api-radar）
 
-> 生成时间：2026-12-22T08:04:18.792Z（在线拉取）
-> 共收录 **127** 条免费条目 / **733** 条模型记录（curated 种子 11 条，缓存 0 条）。
+> 生成时间：2026-12-23T07:56:59.498Z（在线拉取）
+> 共收录 **128** 条免费条目 / **734** 条模型记录（curated 种子 11 条，缓存 0 条）。
 > ⚠️ 免费额度、限速与定价会随时调整，**以各平台官网为准**；标注 "unknown" 的条目表示接口未返回定价信息，需自行核实。
 
 ## 源状态
@@ -26,7 +26,7 @@
 | Together AI | skipped | 0 | 缺少 TOGETHER_API_KEY（模型目录接口需要密钥） |
 | DeepSeek 官方 | skipped | 0 | 缺少 DEEPSEEK_API_KEY（模型目录接口需要密钥） |
 | 百度千帆 | skipped | 0 | 缺少 QIANFAN_ACCESS_KEY（模型目录接口需要密钥） |
-| 社区清单 mnfst/awesome-free-llm-apis (data.json) | ok | 88 |  |
+| 社区清单 mnfst/awesome-free-llm-apis (data.json) | ok | 89 |  |
 | awesome-freellm-apis (134+ 免费 LLM API 大全 README) | ok | 0 | /home/runner/work/free-api-radar/free-api-radar/data/references/awesome-freellm-apis.md |
 
 ## 免费可调用条目（按平台）
@@ -217,6 +217,7 @@
 | google/gemma-4-26b-a4b-it:free（`google/gemma-4-26b-a4b-it:free`） | chat | permanent | 268288 | 需要 Key | Text + Image |
 | openai/gpt-oss-120b:free（`openai/gpt-oss-120b:free`） | chat | permanent | 134144 | 需要 Key | Text (reasoning) |
 | openai/gpt-oss-20b:free（`openai/gpt-oss-20b:free`） | chat | permanent | 134144 | 需要 Key | Text (reasoning) |
+| qwen/qwen3-embedding-8b:free（`qwen/qwen3-embedding-8b:free`） | embedding | permanent | 8192 | 需要 Key | Embeddings |
 
 ### Z AI (Zhipu AI)（community:z-ai-zhipu-ai-）
 
@@ -290,9 +291,9 @@
 | NVIDIA: Nemotron 3.5 Lightning (free)（`nvidia/nemotron-3.5-lightning:free`） | chat | permanent | 1000000 | 无需 Key |  |
 | NVIDIA: Nemotron 3.5 Super VL (free)（`nvidia/nemotron-3.5-super-vl:free`） | chat | permanent | 1000000 | 无需 Key |  |
 | Free Models Router（`openrouter/free`） | chat | permanent | 200000 | 无需 Key |  |
+| Particle AI: Particle-1 (free)（`particle-ai/particle-1:free`） | chat | permanent | 1048576 | 无需 Key |  |
 | Prime Intellect: INTELLECT-4 (free)（`prime-intellect/intellect-4:free`） | chat | permanent | 1048576 | 无需 Key |  |
 | Recursive: Flint 1.1 (free)（`recursive/flint-v1.1:free`） | chat | permanent | 262144 | 无需 Key |  |
-| ScaleDown: Toolcall Fast (free)（`scaledown/toolcall-fast:free`） | chat | permanent | 100000 | 无需 Key |  |
 | ScaleDown: Toolcall (free)（`scaledown/toolcall:free`） | chat | permanent | 1000000 | 无需 Key |  |
 | Z.ai: GLM 5.3 (free)（`z-ai/glm-5.3:free`） | chat | permanent | 1048576 | 无需 Key |  |
 
