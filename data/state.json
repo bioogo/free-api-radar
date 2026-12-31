@@ -1,10 +1,10 @@
 {
-  "lastRunAt": "2026-12-30T08:44:23.742Z",
+  "lastRunAt": "2026-12-31T08:40:36.952Z",
   "mode": "online",
   "totals": {
-    "entries": 736,
-    "free": 127,
-    "platforms": 30,
+    "entries": 741,
+    "free": 134,
+    "platforms": 33,
     "byPlatform": {
       "community:aion-labs": 4,
       "community:axforge": 4,
@@ -12,6 +12,9 @@
       "community:cloudflare-workers-ai": 7,
       "community:cohere": 11,
       "cohere": 1,
+      "community:derouter": 1,
+      "community:dl-new": 1,
+      "community:flopmesh": 4,
       "community:gonka-broker": 4,
       "community:google-gemini": 7,
       "groq": 2,
@@ -24,7 +27,7 @@
       "community:modelscope": 3,
       "community:nvidia-nim": 2,
       "nvidia-nim": 1,
-      "opencode": 145,
+      "opencode": 144,
       "openrouter": 492,
       "community:openrouter": 6,
       "community:ovhcloud-ai-endpoints": 9,
@@ -44,6 +47,9 @@
       "community:cloudflare-workers-ai": 7,
       "community:cohere": 11,
       "cohere": 1,
+      "community:derouter": 1,
+      "community:dl-new": 1,
+      "community:flopmesh": 4,
       "community:gonka-broker": 4,
       "community:google-gemini": 7,
       "groq": 2,
@@ -56,7 +62,7 @@
       "community:modelscope": 3,
       "community:nvidia-nim": 2,
       "nvidia-nim": 1,
-      "opencode": 9,
+      "opencode": 10,
       "openrouter": 19,
       "community:openrouter": 6,
       "community:ovhcloud-ai-endpoints": 9,
@@ -73,13 +79,13 @@
   "perSource": {
     "opencode": {
       "status": "ok",
-      "count": 145,
-      "durationMs": 405
+      "count": 144,
+      "durationMs": 278
     },
     "openrouter": {
       "status": "ok",
       "count": 491,
-      "durationMs": 51
+      "durationMs": 79
     },
     "siliconflow": {
       "status": "skipped",
@@ -90,7 +96,7 @@
     "github-models": {
       "status": "error",
       "error": "Unexpected token 'O', \"OK\r\n\" is not valid JSON",
-      "durationMs": 1652
+      "durationMs": 1096
     },
     "google-ai-studio": {
       "status": "skipped",
@@ -107,7 +113,7 @@
     "dashscope": {
       "status": "skipped",
       "count": 0,
-      "durationMs": 1,
+      "durationMs": 0,
       "skipped": "缺少 DASHSCOPE_API_KEY"
     },
     "cloudflare-workers-ai": {
@@ -172,13 +178,13 @@
     },
     "mnfst-awesome-free-llm-apis": {
       "status": "ok",
-      "count": 89,
-      "durationMs": 106
+      "count": 95,
+      "durationMs": 108
     },
     "awesome-freellm-apis-readme": {
       "status": "ok",
       "count": 0,
-      "durationMs": 79,
+      "durationMs": 121,
       "reference": {
         "id": "awesome-freellm-apis-readme",
         "label": "awesome-freellm-apis (134+ 免费 LLM API 大全 README)",

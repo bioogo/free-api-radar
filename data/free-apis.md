@@ -1,14 +1,14 @@
 # 全平台免费可调用 API 雷达（free-api-radar）
 
-> 生成时间：2026-12-30T08:44:23.742Z（在线拉取）
-> 共收录 **127** 条免费条目 / **736** 条模型记录（curated 种子 11 条，缓存 0 条）。
+> 生成时间：2026-12-31T08:40:36.952Z（在线拉取）
+> 共收录 **134** 条免费条目 / **741** 条模型记录（curated 种子 11 条，缓存 0 条）。
 > ⚠️ 免费额度、限速与定价会随时调整，**以各平台官网为准**；标注 "unknown" 的条目表示接口未返回定价信息，需自行核实。
 
 ## 源状态
 
 | 源 | 状态 | 条目数 | 说明 |
 | --- | --- | --- | --- |
-| OpenCode Zen（WorkSwarm 同源免费网关） | ok | 145 |  |
+| OpenCode Zen（WorkSwarm 同源免费网关） | ok | 144 |  |
 | OpenRouter | ok | 491 |  |
 | SiliconFlow 硅基流动 | skipped | 0 | 缺少 SILICONFLOW_API_KEY（SiliconFlow 模型目录接口需要密钥） |
 | GitHub Models | error | 0 | Unexpected token 'O', "OK
@@ -26,7 +26,7 @@
 | Together AI | skipped | 0 | 缺少 TOGETHER_API_KEY（模型目录接口需要密钥） |
 | DeepSeek 官方 | skipped | 0 | 缺少 DEEPSEEK_API_KEY（模型目录接口需要密钥） |
 | 百度千帆 | skipped | 0 | 缺少 QIANFAN_ACCESS_KEY（模型目录接口需要密钥） |
-| 社区清单 mnfst/awesome-free-llm-apis (data.json) | ok | 89 |  |
+| 社区清单 mnfst/awesome-free-llm-apis (data.json) | ok | 95 |  |
 | awesome-freellm-apis (134+ 免费 LLM API 大全 README) | ok | 0 | /home/runner/work/free-api-radar/free-api-radar/data/references/awesome-freellm-apis.md |
 
 ## 免费可调用条目（按平台）
@@ -96,6 +96,27 @@
 | Command R+（`command-r-plus-08-2024`） | chat | permanent | 131072 | 需要 Key | Text |
 | Command R7B（`command-r7b-12-2024`） | chat | permanent | 131072 | 需要 Key | Text |
 | Command R7B Arabic（`command-r7b-arabic-02-2025`） | chat | permanent | 131072 | 需要 Key | Text |
+
+### deRouter（community:derouter）
+
+| 模型 | 类别 | 免费类型 | 上下文 | 认证 | 备注 |
+| --- | --- | --- | --- | --- | --- |
+| coder3101/gemma-4-31B-it-heretic-TEE（`coder3101/gemma-4-31B-it-heretic-TEE`） | code | permanent | 134144 | 需要 Key | Text + Image |
+
+### dl.new（community:dl-new）
+
+| 模型 | 类别 | 免费类型 | 上下文 | 认证 | 备注 |
+| --- | --- | --- | --- | --- | --- |
+| deepseek/deepseek-v4.1-flash-1214（`deepseek/deepseek-v4.1-flash-1214`） | chat | permanent | 1048576 | 需要 Key | Text (reasoning) |
+
+### FLOPMesh（community:flopmesh）
+
+| 模型 | 类别 | 免费类型 | 上下文 | 认证 | 备注 |
+| --- | --- | --- | --- | --- | --- |
+| qwen/qwen2.5-14b-instruct（`qwen/qwen2.5-14b-instruct`） | chat | permanent | 32768 | 需要 Key | Text |
+| qwen/qwen3-14b（`qwen/qwen3-14b`） | chat | permanent | 40960 | 需要 Key | Text (reasoning) |
+| qwen/qwen3-32b-fp8（`qwen/qwen3-32b-fp8`） | chat | permanent | 16384 | 需要 Key | Text (reasoning) |
+| qwen/qwen3-4b（`qwen/qwen3-4b`） | chat | permanent | 40960 | 需要 Key | Text |
 
 ### Gonka Broker（community:gonka-broker）
 
@@ -262,6 +283,7 @@
 
 | 模型 | 类别 | 免费类型 | 上下文 | 认证 | 备注 |
 | --- | --- | --- | --- | --- | --- |
+| crux-alpha-free（`crux-alpha-free`） | chat | permanent | — | 无需 Key | OpenCode Zen 网关（opencode.ai/zen），华为 WorkSwarm 免费模型的同源网关；免密钥，OpenAI 兼容。 |
 | deepseek-v4.1-flash-free（`deepseek-v4.1-flash-free`） | chat | permanent | — | 无需 Key | OpenCode Zen 网关（opencode.ai/zen），华为 WorkSwarm 免费模型的同源网关；免密钥，OpenAI 兼容。 |
 | flint-v1.1-free（`flint-v1.1-free`） | chat | permanent | — | 无需 Key | OpenCode Zen 网关（opencode.ai/zen），华为 WorkSwarm 免费模型的同源网关；免密钥，OpenAI 兼容。 |
 | hy4-flash-free（`hy4-flash-free`） | chat | permanent | — | 无需 Key | OpenCode Zen 网关（opencode.ai/zen），华为 WorkSwarm 免费模型的同源网关；免密钥，OpenAI 兼容。 |
